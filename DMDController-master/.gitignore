@@ -1,0 +1,10 @@
+# Build artifacts
+Makefile
+DMDController
+*.o
+moc_*.cpp
+ui_*.h
+*.stash
+
+# User-specific files
+*.pro.user*
