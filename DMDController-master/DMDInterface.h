@@ -32,20 +32,11 @@ class DMDInterface
 
   inline unsigned long int getError() { return dmd->getError(); }
   
-  int setupSingleImage(const char*);
-  int setupSwapImage(const char*, const char*);
-  int setupMultipleImages(const char*, const char*);
-
-  int runSequencer();
-  int pauseSequencer();
-
   int quit();
 
   int test();
 
  protected:
-
-  int loadSequence(const char*);
 
  private:
 
